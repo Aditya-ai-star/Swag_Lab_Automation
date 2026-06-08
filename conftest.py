@@ -5,7 +5,8 @@ from selenium import webdriver
 def browser():
     driver = webdriver.Chrome()
     
-   
+    # Maximize browser window
+    driver.maximize_window()
     
     yield driver
     driver.quit()
